@@ -1,0 +1,4 @@
+node_modules/
+output/
+.syslibs/
+.DS_Store
