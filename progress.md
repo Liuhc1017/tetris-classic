@@ -22,3 +22,6 @@ Original prompt: Make tetris. Just make it classic with no additional features
 ## TODO / Handoff
 - Optional: replace local runtime-library workaround by installing system Playwright deps globally (`npx playwright install-deps chromium`) if sudo becomes available.
 - Optional: add a tiny README with run/test commands.
+
+## 2026-02-06 (docs update)
+- Added `README.md` with launch instructions (`python3 -m http.server 4173 --directory .`, open `http://127.0.0.1:4173`) and control mapping.
